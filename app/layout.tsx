@@ -19,6 +19,11 @@ export const metadata: Metadata = {
     title: 'Providence Legal Co. | Professional Legal Services',
     description: 'Expert legal representation and counsel for individuals and businesses. Trusted law firm providing comprehensive legal solutions.',
     keywords: 'law firm, legal services, attorney, lawyer, legal counsel',
+    icons: {
+        icon: '/assets/icon.png',
+        shortcut: '/assets/icon.png',
+        apple: '/assets/icon.png',
+    },
 }
 
 export default function RootLayout({
